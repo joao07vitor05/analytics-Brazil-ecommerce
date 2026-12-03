@@ -3,13 +3,13 @@ from src.gold import load_gold
  
  
 def main():
-    print("1/3 Extraindo dados brutos...")
+    print("1/4 Extraindo dados brutos...")
     raw = extract.extract_all_dfs()
  
-    print("2/3 Transformando dados...")
+    print("2/4 Transformando dados...")
     dfs = transform.run_transform(raw)
  
-    print("3/3 Carregando no PostgreSQL...")
+    print("3/4 Carregando no PostgreSQL...")
     load.load_all(dfs)
 
     print("\n4/4 Construindo e carregando a camada Gold...")
