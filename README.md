@@ -70,26 +70,26 @@ Foram desenvolvidos quatro dashboards no Power BI, cada um dedicado a uma perspe
 
 Análise dos principais indicadores do comércio eletrônico, incluindo receita, pedidos, consumidores e evolução das vendas.
 
-![Dashboard - Visão Geral](./reports/bi/overview.png)
+![Dashboard - Visão Geral](./reports/bi/dashboard_overview.png)
 
 ### Geografia
 
 Análise da distribuição geográfica dos resultados, explorando receita e desempenho por estado e região.
 
-![Dashboard - Geografia](./reports/bi/geography.png)
+![Dashboard - Geografia](./reports/bi/dashboard_geography.png)
 
 
 ### Produtos
 
 Análise do desempenho de categorias e produtos, permitindo identificar os principais resultados e comparar diferentes segmentos.
 
-![Dashboard - Produtos](./reports/bi/products.png)
+![Dashboard - Produtos](./reports/bi/dashboard_products.png)
 
 ### Logística
 
 Investigação dos indicadores relacionados às entregas, frete e desempenho logístico.
 
-![Dashboard - Logística](./reports/bi/logistics.png)
+![Dashboard - Logística](./reports/bi/dashboard_logistics.png)
 
 **Tecnologias:** Power BI, DAX e PostgreSQL.
 
